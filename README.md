@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Oscar! 👋
 
-<!--
-**oscaryasisjr/oscaryasisjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Web Developer
 
-Here are some ideas to get you started:
+I'm passionate about building responsive, user-friendly websites and continuously improving my web development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technologies & Tools
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- Visual Studio Code
+
+### 🚀 Currently Learning
+- Web Development
+- Version Control with Git
+- Building Responsive Websites
+
+### 🎯 My Goal
+To become a skilled Web Developer and create meaningful digital experiences for businesses and individuals.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/oscaryasisjr
+
+---
+
+**Learning, Building, and Growing Every Day.**
+
+*To God be the glory.*
