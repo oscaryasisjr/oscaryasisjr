@@ -1,29 +1,15 @@
-# Hi, I'm Oscar! 👋
+I'm Oscar, a passionate Web Designer and aspiring Web Developer dedicated to creating clean, modern, and responsive websites.
 
-### Aspiring Web Developer
+I enjoy turning ideas into functional and visually appealing web experiences. I focus on building websites that are user-friendly, accessible, and designed to help individuals and businesses establish a strong online presence.
 
-I'm passionate about building responsive, user-friendly websites and continuously improving my web development skills.
+I'm continuously learning, improving my skills, and exploring new technologies to deliver better digital solutions.
 
-### 💻 Technologies & Tools
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
-- Visual Studio Code
+**My goal is simple: to bring your ideas to life through the power of web design and development.**
 
-### 🚀 Currently Learning
-- Web Development
-- Version Control with Git
-- Building Responsive Websites
+📫 Connect With Me
 
-### 🎯 My Goal
-To become a skilled Web Developer and create meaningful digital experiences for businesses and individuals.
+GitHub: https://github.com/oscaryasisjr
 
-### 📫 Connect With Me
-- GitHub: https://github.com/oscaryasisjr
+Learning, Building, and Growing Every Day.
 
----
-
-**Learning, Building, and Growing Every Day.**
-
-*To God be the glory.*
+To God be the glory.
