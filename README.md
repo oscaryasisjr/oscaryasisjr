@@ -13,5 +13,3 @@ I'm continuously learning, improving my skills, and exploring new technologies t
 GitHub: https://github.com/oscaryasisjr
 
 Learning, Building, and Growing Every Day.
-
-To God be the glory.
