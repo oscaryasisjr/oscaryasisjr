@@ -1,4 +1,6 @@
-I'm Oscar, a passionate Web Designer and aspiring Web Developer dedicated to creating clean, modern, and responsive websites.
+# Hi, I'm Oscar! 👋
+
+A passionate Web Designer and aspiring Web Developer dedicated to creating clean, modern, and responsive websites.
 
 I enjoy turning ideas into functional and visually appealing web experiences. I focus on building websites that are user-friendly, accessible, and designed to help individuals and businesses establish a strong online presence.
 
